@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Libreria Web</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+ <header class="navbar">
+    <div class="container navbar-content">
+      <a href="#" class="logo">[NOMBRE DE LA LIBRERÍA]</a>
+
+      <div class="search-container">
+        <input 
+          type="text" 
+          id="search-input" 
+          class="search-input" 
+          placeholder="Busca por título, autor o ISBN"
+        >
+      </div>
+
+      <nav class="nav-links">
+        <a href="#categorias">Categorías</a>
+        <a href="#novedades">Novedades</a>
+        <a href="#ofertas">Ofertas</a>
+        <a href="#carrito" class="cart-link">
+          Carrito <span id="cart-count" class="cart-badge">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Aquí iremos agregando las demás secciones paso a paso -->
+  <main id="main-content">
+    <!-- ELEMENTO 2: SECCIÓN HERO -->
+    <section class="hero">
+      <div class="container hero-content">
+        <span class="hero-kicker">TU PRÓXIMA LECTURA</span>
+        <h1 class="hero-title">Encuentra el libro que no podrás soltar</h1>
+        <p class="hero-subtitle">
+          Explora historias, descubre nuevos autores y encuentra tu próxima lectura.
+        </p>
+        <div class="hero-actions">
+          <button id="btn-catalogo" class="btn btn-primary">Ver catálogo</button>
+          <button id="btn-novedades" class="btn btn-outline">Novedades</button>
+        </div>
+      </div>
+    </section>
+    <!-- ELEMENTO 3: CARRUSEL "UN LIBRO, UNA NUEVA AVENTURA" -->
+    <section id="nueva-aventura" class="showcase-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Un libro, una nueva aventura</h2>
+          <p class="section-subtitle">Catálogo de muestra · libros, precios y disponibilidad de ejemplo</p>
+        </div>
+
+        <div class="showcase-card">
+          <!-- Columna Izquierda: Portada del libro -->
+          <div class="showcase-cover-wrapper">
+            <div id="carousel-cover" class="book-cover-mockup">
+              <span class="cover-top-label">BIBLIOTECA</span>
+              <h3 id="cover-title" class="cover-main-title">Donde empieza el mar</h3>
+              <div class="cover-divider"></div>
+              <span id="cover-author" class="cover-author-name">Lucía Vidal</span>
+              <span class="cover-bottom-label">EDICIÓN DE EJEMPLO</span>
+            </div>
+          </div>
+
+          <!-- Columna Derecha: Información y controles -->
+          <div class="showcase-details">
+            <span id="carousel-category" class="showcase-category">NOVELA CONTEMPORÁNEA</span>
+            <h3 id="carousel-title" class="showcase-book-title">Donde empieza el mar</h3>
+            <p id="carousel-author" class="showcase-author">Lucía Vidal</p>
+            <p id="carousel-synopsis" class="showcase-synopsis">
+              Un regreso inesperado a la costa. Una carta que nunca llegó. Y una historia sobre volver a empezar.
+            </p>
+
+            <div class="showcase-price-row">
+              <span id="carousel-price" class="showcase-price">18,90 €</span>
+              <span id="carousel-stock" class="showcase-stock">Disponible · ejemplo</span>
+            </div>
+
+            <div class="showcase-cta-row">
+              <button id="btn-ver-libro" class="btn btn-primary">Ver libro</button>
+              <span id="carousel-edition" class="showcase-edition-note">Edición impresa · selección de ejemplo</span>
+            </div>
+
+            <!-- Barra inferior del carrusel -->
+            <div class="showcase-controls">
+              <div class="carousel-status">
+                <span id="carousel-counter" class="carousel-counter">01 / 03</span>
+                <div id="carousel-dots" class="carousel-dots">
+                  <span class="dot active" data-index="0"></span>
+                  <span class="dot" data-index="1"></span>
+                  <span class="dot" data-index="2"></span>
+                </div>
+              </div>
+
+              <div class="carousel-arrows">
+                <button id="btn-prev" class="arrow-btn arrow-outline" aria-label="Anterior">←</button>
+                <button id="btn-next" class="arrow-btn arrow-primary" aria-label="Siguiente">→</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Conectamos el JS compilado desde TypeScript -->
+  <script type="module" src="./dist/app.js"></script>   
+</body>
+</html>
