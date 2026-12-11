@@ -1,14 +1,17 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Libreria Web</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@700;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Librería Web</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📚</text></svg>">
 </head>
 <body>
- <header class="navbar">
+
+  <!-- NAVBAR -->
+  <header class="navbar">
     <div class="container navbar-content">
       <a href="#" class="logo">[NOMBRE DE LA LIBRERÍA]</a>
 
@@ -23,8 +26,8 @@
 
       <nav class="nav-links">
         <a href="#categorias">Categorías</a>
-        <a href="#novedades">Novedades</a>
-        <a href="#ofertas">Ofertas</a>
+        <a href="#nueva-aventura">Novedades</a>
+        <a href="#libros-destacados">Ofertas</a>
         <a href="#carrito" class="cart-link">
           Carrito <span id="cart-count" class="cart-badge">0</span>
         </a>
@@ -32,11 +35,10 @@
     </div>
   </header>
 
-  <!-- Aquí iremos agregando las demás secciones paso a paso -->
   <main id="main-content">
-    <!-- ELEMENTO 2: SECCIÓN HERO -->
+    <!-- SECCIÓN HERO -->
     <section class="hero">
-      <div class="container hero-content">
+      <div class="container">
         <span class="hero-kicker">TU PRÓXIMA LECTURA</span>
         <h1 class="hero-title">Encuentra el libro que no podrás soltar</h1>
         <p class="hero-subtitle">
@@ -48,7 +50,8 @@
         </div>
       </div>
     </section>
-    <!-- ELEMENTO 3: CARRUSEL "UN LIBRO, UNA NUEVA AVENTURA" -->
+
+    <!-- CARRUSEL "UN LIBRO, UNA NUEVA AVENTURA" -->
     <section id="nueva-aventura" class="showcase-section">
       <div class="container">
         <div class="section-header">
@@ -57,7 +60,6 @@
         </div>
 
         <div class="showcase-card">
-          <!-- Columna Izquierda: Portada del libro -->
           <div class="showcase-cover-wrapper">
             <div id="carousel-cover" class="book-cover-mockup">
               <span class="cover-top-label">BIBLIOTECA</span>
@@ -68,7 +70,6 @@
             </div>
           </div>
 
-          <!-- Columna Derecha: Información y controles -->
           <div class="showcase-details">
             <span id="carousel-category" class="showcase-category">NOVELA CONTEMPORÁNEA</span>
             <h3 id="carousel-title" class="showcase-book-title">Donde empieza el mar</h3>
@@ -87,7 +88,6 @@
               <span id="carousel-edition" class="showcase-edition-note">Edición impresa · selección de ejemplo</span>
             </div>
 
-            <!-- Barra inferior del carrusel -->
             <div class="showcase-controls">
               <div class="carousel-status">
                 <span id="carousel-counter" class="carousel-counter">01 / 03</span>
@@ -107,8 +107,33 @@
         </div>
       </div>
     </section>
+
+    <!-- CATEGORÍAS Y LIBROS DESTACADOS -->
+    <section id="categorias" class="catalog-section">
+      <div class="container">
+        <div class="categories-block">
+          <h2 class="section-title">Explora por categoría</h2>
+          <div id="category-list" class="category-grid">
+            <button class="category-card active" data-category="Todas">Novela</button>
+            <button class="category-card" data-category="Ciencia y tecnología">Ciencia y tecnología</button>
+            <button class="category-card" data-category="Historia">Historia</button>
+            <button class="category-card" data-category="Infantil">Infantil</button>
+            <button class="category-card" data-category="Desarrollo personal">Desarrollo personal</button>
+          </div>
+        </div>
+
+        <div id="libros-destacados" class="featured-block">
+          <div class="featured-header">
+            <h2 class="section-title">Libros destacados</h2>
+            <a href="#todos" id="btn-ver-todos" class="view-all-link">Ver todos</a>
+          </div>
+          <div id="featured-books-grid" class="books-grid"></div>
+        </div>
+      </div>
+    </section>
   </main>
-<!-- ELEMENTO 5: BARRA DE BENEFICIOS -->
+
+  <!-- BARRA DE BENEFICIOS -->
   <section class="benefits-bar">
     <div class="container benefits-grid">
       <div class="benefit-item">
@@ -126,7 +151,7 @@
     </div>
   </section>
 
-  <!-- ELEMENTO 6: NEWSLETTER -->
+  <!-- NEWSLETTER -->
   <section class="newsletter-section">
     <div class="container newsletter-content">
       <div class="newsletter-text">
@@ -148,7 +173,7 @@
     <p id="newsletter-feedback" class="container newsletter-feedback"></p>
   </section>
 
-  <!-- ELEMENTO 7: FOOTER -->
+  <!-- FOOTER -->
   <footer class="footer">
     <div class="container footer-content">
       <span class="footer-copy">© [NOMBRE DE LA LIBRERÍA]</span>
@@ -159,7 +184,7 @@
       </nav>
     </div>
   </footer>
-  <!-- Conectamos el JS compilado desde TypeScript -->
-  <script type="module" src="./dist/app.js"></script>   
+
+  <script type="module" src="./dist/app.js"></script>
 </body>
 </html>
