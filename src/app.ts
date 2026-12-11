@@ -24,9 +24,6 @@ function initNavbar(): void {
 }
 
 // Inicializar cuando cargue el DOM
-document.addEventListener('DOMContentLoaded', () => {
-  initNavbar();
-});
 function initHeroButtons(): void {
   const btnCatalogo = document.getElementById('btn-catalogo') as HTMLButtonElement | null;
   const btnNovedades = document.getElementById('btn-novedades') as HTMLButtonElement | null;
@@ -41,11 +38,35 @@ function initHeroButtons(): void {
     aventuraSection?.scrollIntoView({ behavior: 'smooth' });
   });
 }
+function initNewsletter(): void {
+  const form = document.getElementById('newsletter-form') as HTMLFormElement | null;
+  const emailInput = document.getElementById('newsletter-email') as HTMLInputElement | null;
+  const feedback = document.getElementById('newsletter-feedback') as HTMLElement | null;
+
+  if (!form || !emailInput || !feedback) return;
+
+  form.addEventListener('submit', (event: Event) => {
+    event.preventDefault();
+    const email = emailInput.value.trim();
+
+    if (!email || !email.includes('@')) {
+      feedback.textContent = 'Por favor, ingresa un correo electrónico válido.';
+      feedback.style.color = '#ffd2d2';
+      return;
+    }
+
+    feedback.textContent = `¡Gracias! Hemos registrado ${email} para recibir novedades.`;
+    feedback.style.color = '#d4f7e2';
+    emailInput.value = '';
+  });
+}
 
 // Actualiza tu listener al final del archivo:
 document.addEventListener('DOMContentLoaded', () => {
   initNavbar();
   initHeroButtons();
+  initCarousel();
+  initNewsletter();
 });
 interface ShowcaseBook {
   category: string;

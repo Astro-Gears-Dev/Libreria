@@ -108,7 +108,57 @@
       </div>
     </section>
   </main>
+<!-- ELEMENTO 5: BARRA DE BENEFICIOS -->
+  <section class="benefits-bar">
+    <div class="container benefits-grid">
+      <div class="benefit-item">
+        <h3 class="benefit-title">Envíos a todo el país</h3>
+        <p class="benefit-detail">[Detalle de envíos]</p>
+      </div>
+      <div class="benefit-item">
+        <h3 class="benefit-title">Pago seguro</h3>
+        <p class="benefit-detail">[Métodos de pago]</p>
+      </div>
+      <div class="benefit-item">
+        <h3 class="benefit-title">Devoluciones fáciles</h3>
+        <p class="benefit-detail">[Política]</p>
+      </div>
+    </div>
+  </section>
 
+  <!-- ELEMENTO 6: NEWSLETTER -->
+  <section class="newsletter-section">
+    <div class="container newsletter-content">
+      <div class="newsletter-text">
+        <h2 class="newsletter-title">Recibe novedades y ofertas</h2>
+        <p class="newsletter-subtitle">Suscríbete y sé el primero en enterarte de nuevos libros.</p>
+      </div>
+
+      <form id="newsletter-form" class="newsletter-form" novalidate>
+        <input 
+          type="email" 
+          id="newsletter-email" 
+          class="newsletter-input" 
+          placeholder="tucorreo@ejemplo.com" 
+          required
+        >
+        <button type="submit" class="btn-subscribe">Suscribirme</button>
+      </form>
+    </div>
+    <p id="newsletter-feedback" class="container newsletter-feedback"></p>
+  </section>
+
+  <!-- ELEMENTO 7: FOOTER -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <span class="footer-copy">© [NOMBRE DE LA LIBRERÍA]</span>
+      <nav class="footer-links">
+        <a href="#contacto">Contacto</a>
+        <a href="#terminos">Términos</a>
+        <a href="#privacidad">Privacidad</a>
+      </nav>
+    </div>
+  </footer>
   <!-- Conectamos el JS compilado desde TypeScript -->
   <script type="module" src="./dist/app.js"></script>   
 </body>
